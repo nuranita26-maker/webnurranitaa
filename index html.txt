@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Anita</title>
+</head>
+<body>
+
+    <img src="gambardiri.jpg" width="120" alt="Foto Profil">
+
+    <h1>NUR Anita</h1>
+    <h2>MAHASISWA SISTEM INFORMASI</h2>
+
+    <ul>
+        <li>Makassar, Sulawesi Selatan</li>
+        <li>Email: email-kamu</li>
+        <li>Telepon: nomor-kamu</li>
+        <li>Kharisma College</li>
+    </ul>
+
+    <h2>OBJECTIVE</h2>
+    <p>
+        Saya adalah mahasiswa Sistem Informasi yang memiliki
+        minat dalam bidang teknologi informasi dan pengembangan
+        website. Saya ingin terus belajar dan mengembangkan
+        kemampuan di bidang teknologi.
+    </p>
+
+    <h2>EDUCATION</h2>
+
+    <p><b>2025 - Sekarang</b></p>
+    <p>Kharisma College</p>
+    <p>Program Studi Sistem Informasi</p>
+
+    <p><b>Sebelumnya</b></p>
+    <p>SMKN 6 Takalar</p>
+
+    <h2>SKILLS</h2>
+    <ul>
+        <li>Microsoft Word</li>
+        <li>Dasar Pemrograman</li>
+        <li>Penggunaan Komputer</li>
+    </ul>
+
+</body>
+</html>
